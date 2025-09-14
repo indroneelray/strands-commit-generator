@@ -12,18 +12,18 @@ args = parser.parse_args()
 logging.info(args.diff)
 
 
-# Create a Bedrock model instance
-model = BedrockModel(
-    model_id="eu.anthropic.claude-sonnet-4-20250514-v1:0",
-    region_name="eu-west-1",
-    streaming=True
-)
-
-# # Ollama
-# model = OllamaModel(
-#   host="http://localhost:11434",
-#   model_id="llama3.2:latest"
+# # Create a Bedrock model instance
+# model = BedrockModel(
+#     model_id="eu.anthropic.claude-sonnet-4-20250514-v1:0",
+#     region_name="eu-west-1",
+#     streaming=True
 # )
+
+# Ollama
+model = OllamaModel(
+  host="http://localhost:11434",
+  model_id="llama3.2:latest"
+)
 
 
 
